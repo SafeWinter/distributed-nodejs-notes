@@ -6,15 +6,15 @@
 
 ![Distributed Systems with Node.js](assets/cover.png)
 
-|       **Title**        | **Distributed Systems with Node.js** [ISBN: 978-1492077299] |
-| :--------------------: | :---------------------------------------------------------: |
-|       **中译本**       |      **《Node.js 实战：分布式系统中的后端服务开发》**       |
-|       **Author**       |                    **Thomas Hunter II**                     |
-|    **Publication**     |                    **OReilly, 2020.11**                     |
-|       **Pages**        |                           **377**                           |
-| **node version (Raw)** |                   `v12.20.0` (2020/11/24)                   |
-| **node version (DIY)** |                    `v26.5.0` (2026/7/8)                     |
-|   **Original Repo**    |       `https://github.com/tlhunter/distributed-node`        |
+|         **Title**         | **Distributed Systems with Node.js** [ISBN: 978-1492077299] |
+| :-----------------------: | :---------------------------------------------------------: |
+|        **中译本**         |      **《Node.js 实战：分布式系统中的后端服务开发》**       |
+|        **Author**         |                    **Thomas Hunter II**                     |
+|      **Publication**      |                    **OReilly, 2020.11**                     |
+|         **Pages**         |                           **377**                           |
+|     **Original Repo**     |       `https://github.com/tlhunter/distributed-node`        |
+| **Original node version** |                   `v12.20.0` (2020/11/24)                   |
+|   **DIY node version**    |                    `v26.5.0` (2026/7/8)                     |
 
 > **Introduction**
 >
@@ -47,8 +47,8 @@ Status available：:heavy_check_mark: (Completed) | :hourglass_flowing_sand: (Wo
 
 | No.  |                  Chapter Title                  |          Status          |
 | :--: | :---------------------------------------------: | :----------------------: |
-| Ch01 |    [Why distributed?](./notes/Ch01/ch01.md)     | :hourglass_flowing_sand: |
-| Ch02 |        [Protocols](./notes/Ch02/ch02.md)        |        :no_entry:        |
+| Ch01 |    [Why distributed?](./notes/Ch01/ch01.md)     |    :heavy_check_mark:    |
+| Ch02 |        [Protocols](./notes/Ch02/ch02.md)        | :hourglass_flowing_sand: |
 | Ch03 |         [Scaling](./notes/Ch03/ch03.md)         |        :no_entry:        |
 | Ch04 |      [Observability](./notes/Ch04/ch04.md)      |        :no_entry:        |
 | Ch05 |       [Containers](./notes/Ch05/ch05.md)        |        :no_entry:        |
@@ -68,3 +68,4 @@ Powershell script for generating markdown files in batch:
 ```
 
  
+
